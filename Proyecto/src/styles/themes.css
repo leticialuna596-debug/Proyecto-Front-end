@@ -1,0 +1,56 @@
+/* Theme Combinations for INF460 Project EcoSphere Portal */
+
+/* 1. Emerald Oasis (Clean Minimalism - Indigo / Slate) */
+.theme-emerald {
+  --theme-primary: #4f46e5; /* indigo-600 */
+  --theme-primary-hover: #4338ca; /* indigo-700 */
+  --theme-primary-light: #6366f1; /* indigo-500 */
+  --theme-primary-bg: #f5f3ff; /* indigo-50 */
+  --theme-accent: #818cf8; /* indigo-400 */
+  --theme-bg: #f8fafc; /* slate-50 */
+  --theme-card: #ffffff;
+  --theme-text: #6b81b4; /* slate-900 */
+  --theme-text-muted: #475569; /* slate-600 */
+  --theme-border: #e2e8f0; /* slate-200 */
+}
+
+/* 2. Ocean Breeze (Clean Minimalism - Sky / Zinc) */
+.theme-ocean {
+  --theme-primary: #0284c7; /* sky-600 */
+  --theme-primary-hover: #0369a1; /* sky-700 */
+  --theme-primary-light: #38bdf8; /* sky-500 */
+  --theme-primary-bg: #f0f9ff; /* sky-50 */
+  --theme-accent: #7dd3fc; /* sky-300 */
+  --theme-bg: #fafafa; /* zinc-50 */
+  --theme-card: #ffffff;
+  --theme-text: #09090b; /* zinc-900 */
+  --theme-text-muted: #52525b; /* zinc-600 */
+  --theme-border: #e4e4e7; /* zinc-200 */
+}
+
+/* 3. Solar Ember (Clean Minimalism - Amber / Stone) */
+.theme-solar {
+  --theme-primary: #b45309; /* amber-700 */
+  --theme-primary-hover: #92400e; /* amber-800 */
+  --theme-primary-light: #d97706; /* amber-600 */
+  --theme-primary-bg: #fffbeb; /* amber-50 */
+  --theme-accent: #f59e0b; /* amber-500 */
+  --theme-bg: #fafaf9; /* stone-50 */
+  --theme-card: #ffffff;
+  --theme-text: #1c1917; /* stone-900 */
+  --theme-text-muted: #57534e; /* stone-600 */
+  --theme-border: #e7e5e4; /* stone-200 */
+}
+
+/* Typography styles */
+.font-sans-custom {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+}
+
+.font-serif-custom {
+  font-family: 'Georgia', 'Playfair Display', serif !important;
+}
+
+.font-mono-custom {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace !important;
+}

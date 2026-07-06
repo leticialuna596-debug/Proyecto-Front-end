@@ -1,0 +1,6 @@
+{
+  "name": "EcoSphere Solutions Portal",
+  "description": "Interactive corporate portal for EcoSphere Solutions, featuring dynamic themes, typography options, weather API integrations, real project calculators, and detailed service galleries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
